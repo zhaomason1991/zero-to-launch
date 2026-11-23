@@ -56,6 +56,7 @@ REQUIRED_REPO_FILES = (
     ".github/PULL_REQUEST_TEMPLATE.md",
     ".github/ISSUE_TEMPLATE/bug_report.md",
     "examples/sample-walkthrough.md",
+    "examples/sample-walkthrough_CN.md",
     "docs/images/logo.svg",
     "docs/images/logo.png",
     "docs/images/hero-banner.png",

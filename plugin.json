@@ -2,12 +2,12 @@
   "name": "zero-to-launch",
   "displayName": "Zero-to-Launch",
   "version": "1.0.0",
-  "description": "End-to-end 0-to-1 product discovery, multi-domain expert red-teaming, behavioral validation, agent-ready build specs, DevSecOps launch gates, and post-launch growth operations.",
+  "description": "A skeptical 0-to-1 launch partner for your coding agent: stress-tests ideas before code, validates real demand, freezes 6 standalone build specs, checks launch security offline, and helps land your first 10 users.",
   "logo": "https://raw.githubusercontent.com/zhaomason1991/zero-to-launch/main/docs/images/logo.png",
   "repository": "https://github.com/zhaomason1991/zero-to-launch",
   "suggestedPrompts": [
-    "Start zero-to-launch from scratch: help me discover and validate a profitable digital product idea",
-    "Red-team my SaaS/app/extension idea with domain experts before I write any code",
-    "Run the zero-to-launch pre-launch security and readiness gate on my current project"
+    "Use zero-to-launch from scratch: ask about my time, skills, and budget first, then help me find, test, build, and ship a small product",
+    "Use zero-to-launch to stress-test my product idea before I write a single line of code",
+    "Run zero-to-launch read-only on this repo to check for leaked keys, auth gaps, and deploy-ignore mistakes"
   ]
 }

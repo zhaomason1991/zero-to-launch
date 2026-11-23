@@ -1,68 +1,90 @@
-# Anonymized End-to-End Walkthrough (`zero-to-launch`)
+[← Back to README](../README.md) &nbsp;/&nbsp; [简体中文](sample-walkthrough_CN.md)
 
-> **Note**: This walkthrough is a **100% fictional, illustrative scenario** demonstrating how `zero-to-launch` rescues a hyped, high-risk idea and turns it into an executable, compliant, live product specification.
+# Full Walkthrough: Reshaping a Doomed Extension Pitch Before Line 1 of Code (Fictional)
 
----
-
-## Scenario Setup (Stage 0 Intake)
-- **Builder (Fictional)**: Alex, a solo part-time frontend engineer (`10h/week × 10 weeks = 100h` → **`70h effective_hours`** after the 70% realism discount; **`4h/week` post-launch maintenance cap**; **`$400` hard cash cap**; zero social followers; refuses on-camera video and cold calling).
-- **Initial Hyped Idea (Track A)**: *"A `$19/mo` Chrome extension that scrapes social profiles and auto-sends AI cold DMs."*
+> **Note**: This is a **100% fictional walkthrough** showing how `zero-to-launch` catches hidden traps early, sets pre-registered validation thresholds, freezes buildable engineering specs, and structures post-launch ops.
 
 ---
 
-## Stage 1 — Anti-Hype Diagnosis & Surgical Pivot
-`zero-to-launch` immediately checks live-date realities instead of cheerleading:
-- **Fatal Traps Found**:
-  1. Target social platform ToS explicitly bans automated scraping & auto-DM (instant user account bans → refund/chargeback cascade).
-  2. Chrome Web Store scrutinizes broad `host_permissions` reading logged-in PII.
-  3. Scraped bios can inject hostile instructions into unsupervised auto-DMs (Indirect Prompt Injection).
-  4. Major MoRs prohibit "automated social media marketing / scraping bots" under Acceptable Use Policies.
-  5. Frequent DOM changes violate Alex's `4h/week` part-time maintenance ceiling.
-- **3-State Verdict**: `Pivot / Narrow Wedge` — cut scraping and auto-DM entirely; keep the validated pain point (B2B consultants hate paying `$30–$50/mo` subscriptions just to fix robotic AI-sounding outreach drafts).
-- **Primary Candidate Selected**: **`BriefLint`** — a zero-scraping, manual-paste B2B outreach linter (free client-side 8-rule instant score + `$29` one-time pack of 200 AI rewrites).
+## Starting Point (Stage 0: Real Constraints)
+
+- **Builder (Fictional)**: Alex, a full-time frontend engineer with 10 hours/week for 10 weeks (100 raw hours, discounted to **70 realistic hours** after a 30% buffer for debugging and life), **4 hours/week** max post-launch maintenance, a **$400** budget cap, zero social following, and a hard no on camera videos or cold calls.
+- **Initial Pitch**: *"A $19/mo Chrome extension that scrapes social profiles and auto-sends AI cold DMs for sales reps."*
 
 ---
 
-## Stage 2 — Multi-Domain Expert Red-Team (V1 `4.83` → V2 `7.38`)
-- **V1 Pre-Mortem & Hard Vetoes**:
-  - Monthly subscription mismatched episodic outreach buyers (high churn + ARL compliance overhead).
-  - Hobby cloud tier prohibited commercial use, and default free DB auto-paused after 7 days with zero backups (`$45/mo` Pro upgrades would blow the `$400` budget).
-  - V1 weighted score: **`4.83 / 10` (`FAIL`)** — two hard vetoes `<= 4.0`.
-- **V2 Surgical Redesign**:
-  - **Cuts**: Removed URL scraping, CRM sync, and monthly subscription billing.
-  - **Additions**: Switched to a **commercially-permitted `$0–$5/mo` edge stack** (Cloudflare Workers + Static Assets + D1 with automatic Time Travel backups + Workers AI stateless inference + Resend custom-domain transactional email + compliant individual MoR), `$29` one-time credit pack (~94% net margin), and deterministic client-side linting as a zero-login acquisition wedge.
-  - **V2 Weighted Score**: **`7.38 / 10` (`PASS`)** — Demand `7.0` / Acquisition `6.5` (both `>= 5.5`, avg `6.75 >= 6.0`), zero vetoes.
-  - Locked `STATE.md` frontmatter enums:
-    ```yaml
-    product_type: web-saas
-    monetization: one-time-purchase
-    cross_border: true
-    redteam_rounds: 1
-    ```
+## Step 1: Reality Check Before Code (Stage 1)
+
+A default coding agent would start generating `manifest.json` immediately. `zero-to-launch` checks current platform rules against Alex's constraints first:
+
+1. **Account bans**: Automated scraping and auto-DMs violate the target platform's ToS. Users lose accounts, triggering refunds and chargebacks.
+2. **Store & payment blocks**: Chrome Web Store heavily scrutinizes broad permissions reading logged-in profiles, and major Merchant-of-Record (MoR) payment processors prohibit automated social outreach bots.
+3. **Security trap**: Scraped bios can embed hostile instructions that hijack unsupervised auto-DMs.
+4. **Maintenance overload**: Frequent DOM changes will blow past a 4-hour/week part-time cap.
+
+**Result**: The pain is real (B2B consultants hate paying $30–$50/mo subscriptions just to fix robotic AI outreach drafts), but the scraping/auto-DM wrapper is unviable.
+
+Alex pivots to a **V1 web app concept (`BriefLint`)**: a manual-paste outreach rewriter with CRM contact sync, initially pitched at `$19/mo` on a familiar hobby host and free database.
 
 ---
 
-## Stage 3 — Phase 0 Behavioral Validation (`Go`)
-- **Elastic Budget**: `10h` active effort + `7` calendar days; `$12` cash spent on domain (within `$40` cap).
-- **Behavioral Proof (Zero Points for Verbal Praise)**:
-  - Concierge manually rewrote 5 real drafts in niche communities (zero-link value first) → 4 adopted immediately.
-  - Isolated static prototype (`../brieflint-proto`, zero prod secrets) received 194 targeted visits → 71 real draft checks (36.6% activation) → 14 real work emails clicking `$29 One-Time Early Access` (7.2%).
-  - Completed 15-minute MoR AUP self-check in Sandbox.
-- **Verdict**: `Go` → choose Clean Rewrite and queue deletion of `../brieflint-proto`.
+## Step 2: Multi-Angle Red-Team & V2 Redesign (Stage 2)
+
+The V1 web draft still fails the weighted scorecard (`4.83 / 10`, with two hard vetoes on unit economics and scope/retention fit):
+
+- **Wrong billing model**: Episodic outreach buyers churn fast on monthly subscriptions, and recurring billing adds extra consumer-law overhead.
+- **Scope creep**: CRM sync blows past a 70-hour effective budget without strengthening the core pitch.
+- **Hidden hosting traps**: The planned hobby tier prohibits commercial SaaS, and the free database auto-pauses after 7 idle days with zero backups ($45/mo Pro upgrades would break the $400 cap).
+
+**Redesigned V2 (`7.38 / 10`, passed)**:
+- **Cut**: CRM sync, monthly billing, and non-commercial free hosting.
+- **Switched to**: A commercially permitted `$0–$5/mo` stack (Cloudflare Workers + Static Assets + D1 with automatic point-in-time backups + stateless Workers AI + Resend custom-domain email + an individual-friendly MoR).
+- **Pricing & wedge**: A free, zero-login 8-rule draft linter to attract organic shares, plus a **$29 one-time pack of 200 AI rewrites** (~90%+ gross margin depending on gateway fees).
 
 ---
 
-## Stage 4 — Verbatim 6-File Spec Pack & Closed-Loop Build
-Running `init_workspace.py --target <PROJECT_DIR> --stage spec` creates `.zero-to-launch/spec/`, frozen with verbatim schemas and DAG-verified tasks:
-1. **`RUN_THIS_PLAN.md`**: Standalone manual with 5 Iron Laws (OS-safe commands, anti-reward-hacking `Evidence:` logs, 3-Strike circuit breaker, `<= 2` batched `[STOP-FOR-HUMAN]` stops, self-contained inline Stage 5 gate).
-2. **`PRD.md`**: Exact 4 flows, `Explicit Non-Goals`, truthful AI retention disclosure, and GDPR Art. 17 tiered erasure (hard-deletes PII while decoupling statutory accounting records).
-3. **`ARCHITECTURE.md`**: Verbatim 7-table D1 SQLite DDL (zero `.down.sql` in `migrations/`), 1:1 PRD-to-API JSON contracts, `GET` page + `POST` verify Magic Link (immune to B2B email scanners), streaming 16KB Body Cap before auth, Cloudflare `period: 60` rate limits, conditional `INSERT ... SELECT ... WHERE credits >= 1`, and symmetric webhook grant + `refund`/`dispute` revocation.
-4. **`TASKS.md`**: Atomic `[AI]` tasks inside `<!-- LAUNCH_BLOCKERS_START -->` ... `<!-- LAUNCH_BLOCKERS_END -->` + 2 single-anchor `[HUMAN]` Batch pointers.
-5. **`HUMAN_HANDOFF.md`**: Granular non-automatable steps (personal-device hygiene, domain DNS SPF/DKIM/DMARC, Sandbox & Live secrets via CLI — zero plaintext secrets).
-6. **`DEPLOY_RUNBOOK.md`**: Staging deploy & load test, non-polluting Production smoke tests, and non-destructive `rollback` / `time-travel restore` commands.
+## Step 3: Pre-Registered 7-Day Behavioral Test (Stage 3)
+
+Before writing production code, the skill locks the budget and pass/kill bar up front (polite praise from friends scores zero):
+
+- **Validation budget**: Max 10 active hours and $12 for a domain.
+- **Pre-registered pass bar**: Manually rewrite 3–5 real drafts in niche threads with genuine adoption, collect **10+ real work emails** requesting the $29 early-access pack from a disposable prototype, and pass a 15-minute MoR Acceptable Use Policy check in Sandbox. Miss the bar, and pivot or kill immediately.
+
+**Illustrative run**:
+1. Rewrote 5 real drafts in niche communities with zero self-promo links; most were adopted with follow-up asks for a tool.
+2. Put up a throwaway static prototype in an isolated folder (zero production keys); within a week it cleared the pre-registered work-email bar and passed Sandbox payment review.
+
+With the gate cleared, Alex commits to a fresh production build and queues deletion of the throwaway prototype folder before launch.
 
 ---
 
-## Stage 5 & Stage 6 — Launch Gate & Weekly Growth Loop
-- **Stage 5**: `check_launch_gate.py --mode full --json` verifies zero unresolved `{{FILL:...}}`, zero unchecked blockers, zero leaked keys across code & `.zero-to-launch/archive/`, clean Git tracking allowlist, and `.assetsignore`/`.gitignore` packaging exclusion (`exit 0`). External real-mailbox test, Staging rollback dry-run, and live deploy complete.
-- **Stage 6**: Passes Day 0 5-Second Above-the-Fold Conversion Audit → Wave 1 72h seed beta to 14 early-access leads → Wave 2 vertical community teardowns → Weekly reconciled unit-economics review (`$86.00` gross from 3 early-bird + 1 full-price order, net `~$80.82` after MoR fees & prorated domain, `2.8h <= 4h` ops) with 1 OMTM and a 6-step Graceful Sunset fallback.
+## Step 4: 6 Concrete Specs & Guarded Build (Stage 4)
+
+The initializer writes 6 spec files under `.zero-to-launch/spec/`, filled verbatim so even another coding agent without `zero-to-launch` installed can pick up from `RUN_THIS_PLAN.md`:
+
+- **`RUN_THIS_PLAN.md`**: Standalone manual with OS-safe command rules, required real command output before checking off tasks, a 3-attempt stop rule on repeated errors, and at most 2 batched human setup stops.
+- **`PRD.md`**: Exact 4 user flows plus explicit scope boundaries so the coding agent does not invent features:
+  ```markdown
+  ## Explicit Non-Goals (Do Not Build in MVP)
+  - No social profile scraping or browser extension
+  - No CRM integration or team workspace
+  - No monthly recurring subscription billing
+  ```
+- **`ARCHITECTURE.md`**: Ready-to-run 7-table D1 SQL schema, 1:1 UI-to-API JSON contracts, and 4 production defenses wired in from Day 1:
+  - Magic Links verify via a confirmation-page `POST` instead of bare `GET` (so corporate email security scanners do not burn one-time tokens);
+  - Streaming 16KB body-size cap runs before auth;
+  - Conditional atomic SQL prevents negative credit balances under concurrent requests;
+  - Payment webhooks symmetrically grant credits on checkout and revoke them on refunds or disputes.
+- **`TASKS.md` & `HUMAN_HANDOFF.md`**: Dependency-ordered coding tasks inside `LAUNCH_BLOCKERS`, plus 2 batched human stops (DNS SPF/DKIM/DMARC, live secrets via CLI, monthly spend caps with auto-reload off) with an explicit top warning never to paste plaintext keys.
+- **`DEPLOY_RUNBOOK.md`**: Staging load tests, non-polluting Production smoke tests, and non-destructive rollback commands.
+
+---
+
+## Steps 5 & 6: Offline Pre-Launch Check, Cold Start & Weekly Ops
+
+- **Pre-Launch Check (Stage 5)**: `check_launch_gate.py --mode full` confirms zero placeholders, zero unchecked blockers, zero leaked keys across code and archives, proper `.env`/`.dev.vars`/private-note exclusions in Git, and deploy-ignore coverage. Real external-inbox email delivery and a Staging rollback dry-run pass before shipping live.
+- **Cold Start & Weekly Ops (Stage 6)**:
+  - **Day 0 audit**: Checks 5-second homepage clarity, zero-login free tool friction, and pricing/refund transparency before posting anywhere.
+  - **Staged rollout**: Days 1–3 open quietly to waitlist leads to watch live email delivery and webhooks; Weeks 1–2 share practical teardown posts in niche threads.
+  - **Honest weekly ledger**: Deducts gateway fees, AI inference cost, and prorated domain cost from gross revenue, and tracks real weekly ops hours against the 4-hour cap.
+  - **Clear keep-or-cut gate**: Freezes new features while traffic is still low; scales once net margin and a repeatable channel hold for 2+ weeks, or runs the 6-step graceful sunset checklist (advance notice + proactive refunds) if traction stalls.
